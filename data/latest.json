@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-28T04:54:33+00:00",
+  "generated_at": "2026-12-01T12:06:23+00:00",
   "verdict": {
     "status": "UNKNOWN",
     "score": 0,
     "max_score": 11,
-    "coverage": 6,
+    "coverage": 2,
     "explanation": "Données absentes ou périmées : verdict suspendu. Ne pas interpréter comme rassurant."
   },
   "indices": {
     "sp500": {
-      "close": 7297.490234375,
-      "date": "2026-11-27",
+      "close": 7344.72998046875,
+      "date": "2026-11-30",
       "change_1w_pct": 5.601711191375025
     },
     "dow": {
-      "close": 50774.8984375,
-      "date": "2026-11-27",
-      "change_1w_pct": 5.4573543638357425
+      "close": 50823.73046875,
+      "date": "2026-11-30",
+      "change_1w_pct": 5.457443608144152
     },
     "nasdaq": {
-      "close": 26726.388671875,
-      "date": "2026-11-27",
-      "change_1w_pct": 6.78177125610171
+      "close": 27065.4296875,
+      "date": "2026-11-30",
+      "change_1w_pct": 6.781779059555815
     }
   },
   "trends": {
@@ -39,71 +39,30 @@
     },
     "dow": {
       "available": true,
-      "close": 50774.8984375,
-      "ma30": 51795.118880208334,
+      "close": 50774.94140625,
+      "ma30": 51795.1203125,
       "ma30_4w_ago": 51579.734635416666,
       "stage4": false,
       "support26": 47998.859375,
       "support_break": false,
       "last_week": "2026-11-27",
-      "change_1w_pct": 5.4573543638357425,
+      "change_1w_pct": 5.457443608144152,
       "weeks": 1822
     },
     "nasdaq": {
       "available": true,
-      "close": 26726.388671875,
-      "ma30": 29100.941276041667,
+      "close": 26726.390625,
+      "ma30": 29100.941341145834,
       "ma30_4w_ago": 29104.73125,
       "stage4": true,
       "support26": 24910.48046875,
       "support_break": false,
       "last_week": "2026-11-27",
-      "change_1w_pct": 6.78177125610171,
+      "change_1w_pct": 6.781779059555815,
       "weeks": 2148
     }
   },
-  "macro": {
-    "yield_spread": 0.25,
-    "yield_spread_date": "2026-11-27",
-    "yield_inverted": false,
-    "yield_curve": {
-      "available": true,
-      "confirmed_inversion": true,
-      "currently_inverted": false,
-      "start_month": "2022-07",
-      "end_month": "2024-08",
-      "months_since_start": 51,
-      "risk_window_12_18m": false,
-      "watch": false,
-      "latest_monthly_average": 0.38761904761904764,
-      "latest_month": "2026-10",
-      "detail": "Inversion mensuelle persistante de 2022-07 à 2024-08; 51 mois depuis le début. Fenêtre historique 12–18 mois: non."
-    },
-    "claims_latest": 189000.0,
-    "claims_latest_date": "2026-11-21",
-    "claims_4w_avg": 196000.0,
-    "claims_13w_avg": 198538.46153846153,
-    "claims_rising": false,
-    "unemployment_latest": 4.1,
-    "unemployment_date": "2026-10-01",
-    "unemployment_rising": false,
-    "chargeoff_latest": 0.55,
-    "chargeoff_date": "2026-04-01",
-    "chargeoffs_rising": false,
-    "cpi_yoy": 4.080556369412025,
-    "fed_funds": 3.88,
-    "inflation_restrictive": false,
-    "dates": {
-      "T10Y2Y": "2026-11-27",
-      "DGS10": "2026-11-25",
-      "DGS2": "2026-11-25",
-      "ICSA": "2026-11-21",
-      "UNRATE": "2026-10-01",
-      "CORALACBS": "2026-04-01",
-      "CPIAUCSL": "2026-10-01",
-      "FEDFUNDS": "2026-10-01"
-    }
-  },
+  "macro": {},
   "ad": {
     "available": false,
     "status": null,
@@ -117,13 +76,13 @@
     "divergence": true,
     "new_low": false,
     "peak_date": "2026-08-14",
-    "last_date": "2026-11-27",
-    "sessions_since_peak": 73,
+    "last_date": "2026-11-30",
+    "sessions_since_peak": 74,
     "price_new_high_after_peak": true,
-    "current": 6444.0,
-    "previous_60d_low": 4911.0,
+    "current": 6318.0,
+    "previous_60d_low": 4910.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-11-28T03:21:51.124621+00:00",
+    "generated_at": "2026-11-30T22:06:32.120367+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -152,54 +111,49 @@
       "weight": 2
     },
     {
-      "name": "Inversion persistante 10 ans–2 ans / risque 12–18 mois",
-      "status": "no",
-      "detail": "Inversion mensuelle persistante de 2022-07 à 2024-08; 51 mois depuis le début. Fenêtre historique 12–18 mois: non. Écart quotidien : 0.25 point.",
+      "name": "Courbe des taux 10 ans – 2 ans inversée",
+      "status": "unknown",
+      "detail": "Séries FRED indisponibles.",
       "weight": 1
     },
     {
       "name": "Inscriptions au chômage en hausse",
-      "status": "no",
-      "detail": "Moyenne 4 semaines 196,000 vs 13 semaines 198,538.",
+      "status": "unknown",
+      "detail": "Séries FRED indisponibles.",
       "weight": 1
     },
     {
       "name": "Taux de charge-offs bancaires en hausse",
-      "status": "no",
-      "detail": "Dernier taux : 0.55 % (2026-04-01).",
+      "status": "unknown",
+      "detail": "Séries FRED indisponibles.",
       "weight": 1
     },
     {
       "name": "Inflation élevée et taux directeurs restrictifs",
-      "status": "no",
-      "detail": "CPI 12 mois : 4.08 % ; Fed Funds : 3.88 %.",
+      "status": "unknown",
+      "detail": "Séries FRED indisponibles.",
       "weight": 1
     }
   ],
   "sources": [
     {
       "name": "S&P 500 — Yahoo Finance",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "cours récupérés"
     },
     {
       "name": "Dow Jones — Yahoo Finance",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "cours récupérés"
     },
     {
       "name": "Nasdaq 100 — Yahoo Finance",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "cours récupérés"
     },
     {
-      "name": "FRED / Federal Reserve",
-      "date": "2026-11-27",
-      "status": "séries publiques récupérées"
-    },
-    {
       "name": "DeanFi — A/D S&P 500 (proxy secondaire)",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "disponible"
     }
   ],
@@ -209,73 +163,32 @@
       "checks": [
         {
           "name": "S&P 500",
-          "date": "2026-11-27",
+          "date": "2026-11-30",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
-          "date": "2026-11-27",
+          "date": "2026-11-30",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
-          "date": "2026-11-27",
+          "date": "2026-11-30",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
-        },
-        {
-          "name": "Demandes chômage",
-          "date": "2026-11-21",
-          "age_days": 7,
-          "max_age_days": 14,
-          "fresh": true
-        },
-        {
-          "name": "Chômage",
-          "date": "2026-10-01",
-          "age_days": 58,
-          "max_age_days": 60,
-          "fresh": true
-        },
-        {
-          "name": "Charge-offs",
-          "date": "2026-04-01",
-          "age_days": 241,
-          "max_age_days": 240,
-          "fresh": false
-        },
-        {
-          "name": "Courbe taux",
-          "date": "2026-11-27",
-          "age_days": 1,
-          "max_age_days": 7,
-          "fresh": true
-        },
-        {
-          "name": "CPI",
-          "date": "2026-10-01",
-          "age_days": 58,
-          "max_age_days": 60,
-          "fresh": true
         }
       ],
-      "all_fresh": false,
-      "stale_items": [
-        {
-          "name": "Charge-offs",
-          "date": "2026-04-01",
-          "age_days": 241,
-          "max_age_days": 240,
-          "fresh": false
-        }
-      ]
+      "all_fresh": true,
+      "stale_items": []
     },
-    "errors": [],
+    "errors": [
+      "FRED: The read operation timed out"
+    ],
     "notes": [
       "La ligne NYSE A/D exacte ($ADLINENYA) n'est pas connectée. Le proxy S&P 500 DeanFi est affiché séparément et ne remplace pas la série NYSE.",
       "La cassure est testée sur deux clôtures hebdomadaires sous le plus bas des 26 semaines précédentes.",
