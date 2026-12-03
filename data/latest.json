@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:26:11+00:00",
+  "generated_at": "2026-12-03T22:16:22+00:00",
   "verdict": {
     "status": "UNKNOWN",
     "score": 0,
@@ -9,18 +9,18 @@
   },
   "indices": {
     "sp500": {
-      "close": 7417.330078125,
-      "date": "2026-12-02",
+      "close": 7405.97998046875,
+      "date": "2026-12-03",
       "change_1w_pct": 5.601711191375025
     },
     "dow": {
-      "close": 51337.55078125,
-      "date": "2026-12-02",
+      "close": 51156.87109375,
+      "date": "2026-12-03",
       "change_1w_pct": 5.457443608144152
     },
     "nasdaq": {
-      "close": 27449.888671875,
-      "date": "2026-12-02",
+      "close": 27610.9921875,
+      "date": "2026-12-03",
       "change_1w_pct": 6.781779059555815
     }
   },
@@ -76,13 +76,13 @@
     "divergence": true,
     "new_low": false,
     "peak_date": "2026-08-14",
-    "last_date": "2026-12-02",
-    "sessions_since_peak": 76,
+    "last_date": "2026-12-03",
+    "sessions_since_peak": 77,
     "price_new_high_after_peak": true,
-    "current": 6165.0,
-    "previous_60d_low": 4472.0,
+    "current": 6766.0,
+    "previous_60d_low": 5182.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-12-02T18:16:46.762067+00:00",
+    "generated_at": "2026-12-03T22:06:21.394342+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -138,22 +138,22 @@
   "sources": [
     {
       "name": "S&P 500 — Yahoo Finance",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "status": "cours récupérés"
     },
     {
       "name": "Dow Jones — Yahoo Finance",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "status": "cours récupérés"
     },
     {
       "name": "Nasdaq 100 — Yahoo Finance",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "status": "cours récupérés"
     },
     {
       "name": "DeanFi — A/D S&P 500 (proxy secondaire)",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "status": "disponible"
     }
   ],
@@ -163,21 +163,21 @@
       "checks": [
         {
           "name": "S&P 500",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "age_days": 0,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "age_days": 0,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "age_days": 0,
           "max_age_days": 4,
           "fresh": true
