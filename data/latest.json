@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:16:22+00:00",
+  "generated_at": "2026-12-04T11:39:18+00:00",
   "verdict": {
     "status": "UNKNOWN",
     "score": 0,
@@ -11,55 +11,55 @@
     "sp500": {
       "close": 7405.97998046875,
       "date": "2026-12-03",
-      "change_1w_pct": 5.601711191375025
+      "change_1w_pct": 1.4866720284558488
     },
     "dow": {
       "close": 51156.87109375,
       "date": "2026-12-03",
-      "change_1w_pct": 5.457443608144152
+      "change_1w_pct": 0.7522011388337857
     },
     "nasdaq": {
-      "close": 27610.9921875,
+      "close": 27610.990234375,
       "date": "2026-12-03",
-      "change_1w_pct": 6.781779059555815
+      "change_1w_pct": 3.3098356668765483
     }
   },
   "trends": {
     "sp500": {
       "available": true,
-      "close": 7297.490234375,
-      "ma30": 7539.722054036459,
-      "ma30_4w_ago": 7512.780061848958,
+      "close": 7405.97998046875,
+      "ma30": 7539.957047526042,
+      "ma30_4w_ago": 7531.445719401042,
       "stage4": false,
       "support26": 6882.66015625,
       "support_break": false,
-      "last_week": "2026-11-27",
-      "change_1w_pct": 5.601711191375025,
-      "weeks": 2187
+      "last_week": "2026-12-03",
+      "change_1w_pct": 1.4866720284558488,
+      "weeks": 2188
     },
     "dow": {
       "available": true,
-      "close": 50774.94140625,
-      "ma30": 51795.1203125,
-      "ma30_4w_ago": 51579.734635416666,
+      "close": 51156.87109375,
+      "ma30": 51846.710677083334,
+      "ma30_4w_ago": 51692.03997395833,
       "stage4": false,
       "support26": 47998.859375,
       "support_break": false,
-      "last_week": "2026-11-27",
-      "change_1w_pct": 5.457443608144152,
-      "weeks": 1822
+      "last_week": "2026-12-03",
+      "change_1w_pct": 0.7522011388337857,
+      "weeks": 1823
     },
     "nasdaq": {
       "available": true,
-      "close": 26726.390625,
-      "ma30": 29100.941341145834,
-      "ma30_4w_ago": 29104.73125,
+      "close": 27610.990234375,
+      "ma30": 29046.8080078125,
+      "ma30_4w_ago": 29167.186263020834,
       "stage4": true,
       "support26": 24910.48046875,
       "support_break": false,
-      "last_week": "2026-11-27",
-      "change_1w_pct": 6.781779059555815,
-      "weeks": 2148
+      "last_week": "2026-12-03",
+      "change_1w_pct": 3.3098356668765483,
+      "weeks": 2149
     }
   },
   "macro": {},
@@ -164,21 +164,21 @@
         {
           "name": "S&P 500",
           "date": "2026-12-03",
-          "age_days": 0,
+          "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
           "date": "2026-12-03",
-          "age_days": 0,
+          "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
           "date": "2026-12-03",
-          "age_days": 0,
+          "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         }
