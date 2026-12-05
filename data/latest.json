@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:39:18+00:00",
+  "generated_at": "2026-12-05T04:40:12+00:00",
   "verdict": {
     "status": "UNKNOWN",
     "score": 0,
@@ -9,56 +9,56 @@
   },
   "indices": {
     "sp500": {
-      "close": 7405.97998046875,
-      "date": "2026-12-03",
-      "change_1w_pct": 1.4866720284558488
+      "close": 7297.06982421875,
+      "date": "2026-12-04",
+      "change_1w_pct": -0.005761023896544426
     },
     "dow": {
-      "close": 51156.87109375,
-      "date": "2026-12-03",
-      "change_1w_pct": 0.7522011388337857
+      "close": 50760.80078125,
+      "date": "2026-12-04",
+      "change_1w_pct": -0.027849613625074987
     },
     "nasdaq": {
-      "close": 27610.990234375,
-      "date": "2026-12-03",
-      "change_1w_pct": 3.3098356668765483
+      "close": 26895.38671875,
+      "date": "2026-12-04",
+      "change_1w_pct": 0.6323191789014748
     }
   },
   "trends": {
     "sp500": {
       "available": true,
-      "close": 7405.97998046875,
-      "ma30": 7539.957047526042,
+      "close": 7297.06982421875,
+      "ma30": 7536.326708984375,
       "ma30_4w_ago": 7531.445719401042,
       "stage4": false,
       "support26": 6882.66015625,
       "support_break": false,
-      "last_week": "2026-12-03",
-      "change_1w_pct": 1.4866720284558488,
+      "last_week": "2026-12-04",
+      "change_1w_pct": -0.005761023896544426,
       "weeks": 2188
     },
     "dow": {
       "available": true,
-      "close": 51156.87109375,
-      "ma30": 51846.710677083334,
+      "close": 50760.80078125,
+      "ma30": 51833.50833333333,
       "ma30_4w_ago": 51692.03997395833,
       "stage4": false,
       "support26": 47998.859375,
       "support_break": false,
-      "last_week": "2026-12-03",
-      "change_1w_pct": 0.7522011388337857,
+      "last_week": "2026-12-04",
+      "change_1w_pct": -0.027849613625074987,
       "weeks": 1823
     },
     "nasdaq": {
       "available": true,
-      "close": 27610.990234375,
-      "ma30": 29046.8080078125,
+      "close": 26895.38671875,
+      "ma30": 29022.954557291665,
       "ma30_4w_ago": 29167.186263020834,
       "stage4": true,
       "support26": 24910.48046875,
       "support_break": false,
-      "last_week": "2026-12-03",
-      "change_1w_pct": 3.3098356668765483,
+      "last_week": "2026-12-04",
+      "change_1w_pct": 0.6323191789014748,
       "weeks": 2149
     }
   },
@@ -76,13 +76,13 @@
     "divergence": true,
     "new_low": false,
     "peak_date": "2026-08-14",
-    "last_date": "2026-12-03",
-    "sessions_since_peak": 77,
+    "last_date": "2026-12-04",
+    "sessions_since_peak": 78,
     "price_new_high_after_peak": true,
-    "current": 6766.0,
-    "previous_60d_low": 5182.0,
+    "current": 6819.0,
+    "previous_60d_low": 5185.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-12-03T22:06:21.394342+00:00",
+    "generated_at": "2026-12-04T22:06:28.910354+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -138,22 +138,22 @@
   "sources": [
     {
       "name": "S&P 500 — Yahoo Finance",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "cours récupérés"
     },
     {
       "name": "Dow Jones — Yahoo Finance",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "cours récupérés"
     },
     {
       "name": "Nasdaq 100 — Yahoo Finance",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "cours récupérés"
     },
     {
       "name": "DeanFi — A/D S&P 500 (proxy secondaire)",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "disponible"
     }
   ],
@@ -163,21 +163,21 @@
       "checks": [
         {
           "name": "S&P 500",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
