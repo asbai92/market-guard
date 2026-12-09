@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:30:44+00:00",
+  "generated_at": "2026-12-09T07:52:57+00:00",
   "verdict": {
     "status": "UNKNOWN",
     "score": 0,
@@ -9,18 +9,18 @@
   },
   "indices": {
     "sp500": {
-      "close": 7222.5400390625,
-      "date": "2026-12-07",
+      "close": 7257.080078125,
+      "date": "2026-12-08",
       "change_1w_pct": -0.005761023896544426
     },
     "dow": {
-      "close": 50420.609375,
-      "date": "2026-12-07",
+      "close": 50738.80078125,
+      "date": "2026-12-08",
       "change_1w_pct": -0.027872693415376126
     },
     "nasdaq": {
-      "close": 26454.1796875,
-      "date": "2026-12-07",
+      "close": 26691.380859375,
+      "date": "2026-12-08",
       "change_1w_pct": 0.6323337946049445
     }
   },
@@ -76,13 +76,13 @@
     "divergence": true,
     "new_low": false,
     "peak_date": "2026-08-14",
-    "last_date": "2026-12-07",
-    "sessions_since_peak": 79,
+    "last_date": "2026-12-08",
+    "sessions_since_peak": 80,
     "price_new_high_after_peak": true,
-    "current": 6733.0,
-    "previous_60d_low": 5309.0,
+    "current": 6823.0,
+    "previous_60d_low": 5456.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-12-07T22:06:24.258921+00:00",
+    "generated_at": "2026-12-08T22:06:21.509919+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -138,22 +138,22 @@
   "sources": [
     {
       "name": "S&P 500 — Yahoo Finance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "status": "cours récupérés"
     },
     {
       "name": "Dow Jones — Yahoo Finance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "status": "cours récupérés"
     },
     {
       "name": "Nasdaq 100 — Yahoo Finance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "status": "cours récupérés"
     },
     {
       "name": "DeanFi — A/D S&P 500 (proxy secondaire)",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "status": "disponible"
     }
   ],
@@ -163,21 +163,21 @@
       "checks": [
         {
           "name": "S&P 500",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
