@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:27:59+00:00",
+  "generated_at": "2026-12-18T02:38:26+00:00",
   "verdict": {
     "status": "CAUTION",
     "score": 0,
@@ -9,62 +9,62 @@
   },
   "indices": {
     "sp500": {
-      "close": 6974.080078125,
-      "date": "2026-12-16",
-      "change_1w_pct": -3.1642824846954354
+      "close": 7196.60009765625,
+      "date": "2026-12-17",
+      "change_1w_pct": 1.8458397862394005
     },
     "dow": {
-      "close": 47916.421875,
-      "date": "2026-12-16",
-      "change_1w_pct": -3.480856363510154
+      "close": 48973.7890625,
+      "date": "2026-12-17",
+      "change_1w_pct": -0.04100480345400337
     },
     "nasdaq": {
-      "close": 26252.681640625,
-      "date": "2026-12-16",
-      "change_1w_pct": -2.16595112429232
+      "close": 27406.294921875,
+      "date": "2026-12-17",
+      "change_1w_pct": 4.155556424836693
     }
   },
   "trends": {
     "sp500": {
       "available": true,
-      "close": 7066.169921875,
-      "ma30": 7524.915706380209,
-      "ma30_4w_ago": 7545.966048177083,
+      "close": 7196.60009765625,
+      "ma30": 7515.686702473959,
+      "ma30_4w_ago": 7537.476383463541,
       "stage4": true,
       "support26": 6882.66015625,
       "support_break": false,
-      "last_week": "2026-12-11",
-      "change_1w_pct": -3.1642824846954354,
-      "weeks": 2189
+      "last_week": "2026-12-17",
+      "change_1w_pct": 1.8458397862394005,
+      "weeks": 2190
     },
     "dow": {
       "available": true,
-      "close": 48993.87890625,
-      "ma30": 51815.76484375,
-      "ma30_4w_ago": 51788.710677083334,
+      "close": 48973.7890625,
+      "ma30": 51762.23450520833,
+      "ma30_4w_ago": 51752.597916666666,
       "stage4": false,
       "support26": 47998.859375,
       "support_break": false,
-      "last_week": "2026-12-11",
-      "change_1w_pct": -3.480856363510154,
-      "weeks": 1824
+      "last_week": "2026-12-17",
+      "change_1w_pct": -0.04100480345400337,
+      "weeks": 1825
     },
     "nasdaq": {
       "available": true,
-      "close": 26312.849609375,
-      "ma30": 28929.209700520834,
-      "ma30_4w_ago": 29209.56328125,
+      "close": 27406.294921875,
+      "ma30": 28860.031510416666,
+      "ma30_4w_ago": 29133.740299479166,
       "stage4": true,
       "support26": 24910.48046875,
       "support_break": false,
-      "last_week": "2026-12-11",
-      "change_1w_pct": -2.16595112429232,
-      "weeks": 2150
+      "last_week": "2026-12-17",
+      "change_1w_pct": 4.155556424836693,
+      "weeks": 2151
     }
   },
   "macro": {
-    "yield_spread": 0.19,
-    "yield_spread_date": "2026-12-16",
+    "yield_spread": 0.18,
+    "yield_spread_date": "2026-12-17",
     "yield_inverted": false,
     "yield_curve": {
       "available": true,
@@ -79,10 +79,10 @@
       "latest_month": "2026-11",
       "detail": "Inversion mensuelle persistante de 2022-07 à 2024-08; 52 mois depuis le début. Fenêtre historique 12–18 mois: non."
     },
-    "claims_latest": 193000.0,
-    "claims_latest_date": "2026-12-05",
-    "claims_4w_avg": 191750.0,
-    "claims_13w_avg": 195615.38461538462,
+    "claims_latest": 181000.0,
+    "claims_latest_date": "2026-12-12",
+    "claims_4w_avg": 187000.0,
+    "claims_13w_avg": 194461.53846153847,
     "claims_rising": false,
     "unemployment_latest": 4.0,
     "unemployment_date": "2026-11-01",
@@ -94,10 +94,10 @@
     "fed_funds": 3.88,
     "inflation_restrictive": false,
     "dates": {
-      "T10Y2Y": "2026-12-16",
-      "DGS10": "2026-12-15",
-      "DGS2": "2026-12-15",
-      "ICSA": "2026-12-05",
+      "T10Y2Y": "2026-12-17",
+      "DGS10": "2026-12-16",
+      "DGS2": "2026-12-16",
+      "ICSA": "2026-12-12",
       "UNRATE": "2026-11-01",
       "CORALACBS": "2026-07-01",
       "CPIAUCSL": "2026-11-01",
@@ -117,13 +117,13 @@
     "divergence": true,
     "new_low": false,
     "peak_date": "2026-08-14",
-    "last_date": "2026-12-16",
-    "sessions_since_peak": 86,
+    "last_date": "2026-12-17",
+    "sessions_since_peak": 87,
     "price_new_high_after_peak": true,
-    "current": 6502.0,
-    "previous_60d_low": 6069.0,
+    "current": 7101.0,
+    "previous_60d_low": 6336.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-12-16T22:07:02.499475+00:00",
+    "generated_at": "2026-12-17T22:06:36.304806+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -154,13 +154,13 @@
     {
       "name": "Inversion persistante 10 ans–2 ans / risque 12–18 mois",
       "status": "no",
-      "detail": "Inversion mensuelle persistante de 2022-07 à 2024-08; 52 mois depuis le début. Fenêtre historique 12–18 mois: non. Écart quotidien : 0.19 point.",
+      "detail": "Inversion mensuelle persistante de 2022-07 à 2024-08; 52 mois depuis le début. Fenêtre historique 12–18 mois: non. Écart quotidien : 0.18 point.",
       "weight": 1
     },
     {
       "name": "Inscriptions au chômage en hausse",
       "status": "no",
-      "detail": "Moyenne 4 semaines 191,750 vs 13 semaines 195,615.",
+      "detail": "Moyenne 4 semaines 187,000 vs 13 semaines 194,462.",
       "weight": 1
     },
     {
@@ -179,27 +179,27 @@
   "sources": [
     {
       "name": "S&P 500 — Yahoo Finance",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "cours récupérés"
     },
     {
       "name": "Dow Jones — Yahoo Finance",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "cours récupérés"
     },
     {
       "name": "Nasdaq 100 — Yahoo Finance",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "cours récupérés"
     },
     {
       "name": "FRED / Federal Reserve",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "séries publiques récupérées"
     },
     {
       "name": "DeanFi — A/D S&P 500 (proxy secondaire)",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "disponible"
     }
   ],
@@ -209,49 +209,49 @@
       "checks": [
         {
           "name": "S&P 500",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "age_days": 1,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Demandes chômage",
-          "date": "2026-12-05",
-          "age_days": 12,
+          "date": "2026-12-12",
+          "age_days": 6,
           "max_age_days": 14,
           "fresh": true
         },
         {
           "name": "Chômage",
           "date": "2026-11-01",
-          "age_days": 46,
+          "age_days": 47,
           "max_age_days": 60,
           "fresh": true
         },
         {
           "name": "Charge-offs",
           "date": "2026-07-01",
-          "age_days": 169,
+          "age_days": 170,
           "max_age_days": 240,
           "fresh": true
         },
         {
           "name": "Courbe taux",
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "age_days": 1,
           "max_age_days": 7,
           "fresh": true
@@ -259,7 +259,7 @@
         {
           "name": "CPI",
           "date": "2026-11-01",
-          "age_days": 46,
+          "age_days": 47,
           "max_age_days": 60,
           "fresh": true
         }
