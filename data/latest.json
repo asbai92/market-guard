@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:19:44+00:00",
+  "generated_at": "2026-12-26T03:17:21+00:00",
   "verdict": {
     "status": "CAUTION",
     "score": 2,
@@ -19,9 +19,9 @@
       "change_1w_pct": 1.945591026155724
     },
     "nasdaq": {
-      "close": 28003.51171875,
+      "close": 28003.509765625,
       "date": "2026-12-24",
-      "change_1w_pct": 0.6351869733081328
+      "change_1w_pct": 0.6351799544348724
     }
   },
   "trends": {
@@ -51,14 +51,14 @@
     },
     "nasdaq": {
       "available": true,
-      "close": 28003.51171875,
-      "ma30": 28796.39140625,
+      "close": 28003.509765625,
+      "ma30": 28796.391341145834,
       "ma30_4w_ago": 29100.941341145834,
       "stage4": true,
       "support26": 24910.48046875,
       "support_break": false,
       "last_week": "2026-12-24",
-      "change_1w_pct": 0.6351869733081328,
+      "change_1w_pct": 0.6351799544348724,
       "weeks": 2152
     }
   },
@@ -120,10 +120,10 @@
     "last_date": "2026-12-24",
     "sessions_since_peak": 92,
     "price_new_high_after_peak": true,
-    "current": 8072.0,
-    "previous_60d_low": 6041.0,
+    "current": 8004.0,
+    "previous_60d_low": 5973.0,
     "detail": "Divergence > 3 mois: True. Nouveau plus bas A/D sur 60 séances: False. Univers S&P 500, proxy.",
-    "generated_at": "2026-12-24T22:06:23.252482+00:00",
+    "generated_at": "2026-12-26T01:20:30.049166+00:00",
     "warning": "Univers S&P 500 uniquement : indicateur secondaire, non substituable à la NYSE A/D Line."
   },
   "criteria": [
@@ -210,56 +210,56 @@
         {
           "name": "S&P 500",
           "date": "2026-12-24",
-          "age_days": 1,
+          "age_days": 2,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Dow Jones",
           "date": "2026-12-24",
-          "age_days": 1,
+          "age_days": 2,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Nasdaq 100",
           "date": "2026-12-24",
-          "age_days": 1,
+          "age_days": 2,
           "max_age_days": 4,
           "fresh": true
         },
         {
           "name": "Demandes chômage",
           "date": "2026-12-19",
-          "age_days": 6,
+          "age_days": 7,
           "max_age_days": 14,
           "fresh": true
         },
         {
           "name": "Chômage",
           "date": "2026-11-01",
-          "age_days": 54,
+          "age_days": 55,
           "max_age_days": 60,
           "fresh": true
         },
         {
           "name": "Charge-offs",
           "date": "2026-07-01",
-          "age_days": 177,
+          "age_days": 178,
           "max_age_days": 240,
           "fresh": true
         },
         {
           "name": "Courbe taux",
           "date": "2026-12-24",
-          "age_days": 1,
+          "age_days": 2,
           "max_age_days": 7,
           "fresh": true
         },
         {
           "name": "CPI",
           "date": "2026-11-01",
-          "age_days": 54,
+          "age_days": 55,
           "max_age_days": 60,
           "fresh": true
         }
