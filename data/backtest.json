@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:12:24.876941+00:00",
+  "generated_at": "2026-12-27T08:50:52.645962+00:00",
   "method": "Simulation hebdomadaire sans anticipation: signal évalué à la clôture, position modifiée pour la semaine suivante. Sortie si MM30 descendante + cassure confirmée; réentrée après deux clôtures au-dessus de MM30 avec moyenne en hausse. Cash rémunéré 0%; sans frais, fiscalité, glissement ni dividendes. Résultats historiques non prédictifs.",
   "crises": [
     {
@@ -90,19 +90,19 @@
   "statistics": {
     "S&P 500": {
       "signal_weeks": 7,
-      "weeks_total": 1929,
+      "weeks_total": 1930,
       "signal_frequency_pct": 0.36,
       "first_signal": "2001-03-23"
     },
     "Dow Jones": {
       "signal_weeks": 8,
-      "weeks_total": 1825,
+      "weeks_total": 1826,
       "signal_frequency_pct": 0.44,
       "first_signal": "2002-07-19"
     },
     "Nasdaq 100": {
       "signal_weeks": 9,
-      "weeks_total": 1929,
+      "weeks_total": 1930,
       "signal_frequency_pct": 0.47,
       "first_signal": "2001-03-02"
     }
@@ -110,18 +110,18 @@
   "comparisons": {
     "S&P 500": {
       "buy_and_hold": {
-        "total_return_pct": 2163.56,
-        "cagr_pct": 8.98,
+        "total_return_pct": 2203.74,
+        "cagr_pct": 9.03,
         "max_drawdown_pct": -56.24,
         "time_in_market_pct": 100.0,
-        "weeks": 1894
+        "weeks": 1895
       },
       "strategy": {
         "total_return_pct": 253.37,
         "cagr_pct": 3.54,
         "max_drawdown_pct": -25.38,
         "time_in_market_pct": 29.1,
-        "weeks": 1894
+        "weeks": 1895
       },
       "exits": [
         "2001-03-23"
@@ -131,18 +131,18 @@
     },
     "Dow Jones": {
       "buy_and_hold": {
-        "total_return_pct": 1417.16,
-        "cagr_pct": 8.25,
+        "total_return_pct": 1446.67,
+        "cagr_pct": 8.31,
         "max_drawdown_pct": -52.98,
         "time_in_market_pct": 100.0,
-        "weeks": 1790
+        "weeks": 1791
       },
       "strategy": {
         "total_return_pct": 145.42,
         "cagr_pct": 2.65,
         "max_drawdown_pct": -31.59,
         "time_in_market_pct": 28.8,
-        "weeks": 1790
+        "weeks": 1791
       },
       "exits": [
         "2002-07-19"
@@ -152,18 +152,18 @@
     },
     "Nasdaq 100": {
       "buy_and_hold": {
-        "total_return_pct": 14272.21,
-        "cagr_pct": 14.68,
+        "total_return_pct": 14363.5,
+        "cagr_pct": 14.69,
         "max_drawdown_pct": -82.62,
         "time_in_market_pct": 100.0,
-        "weeks": 1894
+        "weeks": 1895
       },
       "strategy": {
         "total_return_pct": 871.69,
         "cagr_pct": 6.47,
         "max_drawdown_pct": -59.9,
         "time_in_market_pct": 28.9,
-        "weeks": 1894
+        "weeks": 1895
       },
       "exits": [
         "2001-03-02"
@@ -178,18 +178,18 @@
     "start": "2009-01-02",
     "comparison_using_nasdaq_signal": {
       "buy_and_hold": {
-        "total_return_pct": -39.39,
-        "cagr_pct": -2.86,
+        "total_return_pct": -32.24,
+        "cagr_pct": -2.23,
         "max_drawdown_pct": -99.54,
         "time_in_market_pct": 100.0,
-        "weeks": 886
+        "weeks": 887
       },
       "strategy": {
         "total_return_pct": -77.26,
-        "cagr_pct": -8.24,
+        "cagr_pct": -8.22,
         "max_drawdown_pct": -99.54,
-        "time_in_market_pct": 73.5,
-        "weeks": 886
+        "time_in_market_pct": 73.4,
+        "weeks": 887
       },
       "exits": [
         "2022-05-06"
